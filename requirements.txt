@@ -1,0 +1,16 @@
+transformers
+torch
+diffusers
+vllm
+pydantic-ai-slim
+openai
+crewai
+langchain
+langgraph
+ollama
+huggingface_hub
+ipywidgets
+accelerate
+datasets
+sentencepiece
+protobuf
